@@ -1,0 +1,56 @@
+---
+title: 'FTB Evolution 2 Mining Dimension — Portal Recipes & Unlocks'
+description: 'How to unlock and craft all three FTB Evolution 2 mining portals in the Fabricator: ingredients, energy, Skyline stages and Overworld-only placement.'
+category: 'guides'
+image: '../../../../assets/covers/en-guides-mining-dimension.png'
+date: 2026-12-19
+lastModified: 2026-12-19
+gameVersion: 'v1.13.1'
+tags: ['mining-dimension', 'portal', 'nether-mining', 'end-mining']
+summary: 'All three FTB Evolution 2 mining portals are crafted in the FTB Fabricator. The Overworld Mining Portal unlocks after the Skyline, Nether Mining after a Wither kill, and End Mining after Free the End. Every portal only works in the Overworld.'
+faq:
+  - question: 'How do you unlock the FTB Evolution 2 mining dimension portal?'
+    answer: 'Build the FTB Skyline first. That sets the skyline_unlocked stage. Then craft the Mining Portal in the FTB Fabricator from 8 Obsidian and 1 Diamond Pickaxe. The craft takes 400 ticks at 2,500 FE/t, for 1,000,000 FE total.'
+  - question: 'Can you place a mining portal in the Nether?'
+    answer: 'No. All three portals only work in the Overworld. Placed in the Nether, a portal refuses to send you anywhere. Build it at home. The dimension builds a matching portal where you land for the trip home.'
+  - question: 'When does the Nether Mining Portal unlock?'
+    answer: 'The skyline2_unlocked stage requires killing a Wither after the team built the Skyline. The Fabricator recipe is 8 Nether Bricks, 1 Netherite Pickaxe, and 10,000 mB Lava, costing 3,000,000 FE.'
+  - question: 'When does the End Mining Portal unlock?'
+    answer: 'The skyline3_unlocked stage is Free the End: kill the Ender Dragon. An earlier kill still counts if anyone on the team has the advancement. The recipe is 8 End Stone, 1 Diamond Pickaxe, 8 Echo Shards, and 10,000 mB Unstable Portal Fluid, costing 800,000 FE.'
+---
+
+import Callout from '~/components/mdx/Callout.astro';
+
+Updated for v1.13.1. This page covers the FTB Evolution 2 mining dimension portal recipes, unlock stages, energy costs, and what each dimension contains. Build the [FTB Fabricator and Skyline](/guides/progression/) first. Ore names by dimension are also listed on [ores and resources](/items/ores-resources/).
+
+## Where are the mining portals crafted?
+
+All three portals are crafted **in the FTB Fabricator**. The default JAMD portal-block crafting recipes are disabled in the pack (`neoforge:never`). If you have not built the Fabricator yet, start with the [getting started](/guides/getting-started/) guide.
+
+| Portal | Result | Unlock stage / trigger | Ingredients | Fluid | Ticks × FE/t | Total energy |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mining Portal (Overworld) | `jamd:portal_block` | `skyline_unlocked` (build the FTB Skyline) | 8 Obsidian + 1 Diamond Pickaxe | — | 400 × 2,500 | 1,000,000 FE |
+| Nether Mining Portal | `jamd:nether_portal` | `skyline2_unlocked` — kill a Wither after the team built the Skyline | 8 Nether Bricks + 1 Netherite Pickaxe | 10,000 mB Lava | 600 × 5,000 | 3,000,000 FE |
+| End Mining Portal | `jamd:end_portal` | `skyline3_unlocked` — Free the End (kill the Ender Dragon; an earlier kill still counts if anyone on the team has the advancement) | 8 End Stone + 1 Diamond Pickaxe + 8 Echo Shards | 10,000 mB Unstable Portal Fluid (Just Dire Things) | 80 × 10,000 | 800,000 FE |
+
+<Callout type="warn" title="Overworld only">All three portals only work in the Overworld. Placed in the Nether it refuses to send you anywhere — build it at home.</Callout>
+
+The Fabricator stores up to 1,000,000,000 FE and pauses if power runs out. Size your cables and storage before these crafts. See [power generation](/items/power-generation/).
+
+## What is inside the Mining Dimension?
+
+The Mining Dimension is a flat world made for digging. Under a grass surface sit **64 layers of stone and 64 of deepslate**, with ore veins down to bedrock. It contains vanilla ores plus most of the pack's modded ores, **Adamantite** included.
+
+Replication's ore only generates in the Mining Dimension, so finish the Mining Dimension quest first. Replication is covered on the [storage](/items/storage-ae2/) page.
+
+## What is inside Nether Mining?
+
+Nether Mining has **128 layers of solid netherrack** with nether ores including **Aeternium** and **Ancient Debris**. Occultism's **Iesnium** is there but only shows while wearing Otherworld Goggles and needs an Infused Pickaxe. Dimension files: 1 layer `ftb:nether_bedrock` + 128 layers of netherrack.
+
+## What is inside End Mining?
+
+End Mining has **128 layers of solid end stone** with end ores including **Aurichalcum** and **Niobium**. Dimension files: 1 layer `ftb:end_bedrock` + 128 layers of end stone.
+
+## How do the unlocks line up with progression?
+
+The Skyline is the first Feed The Beast Progress machine after the Fabricator. The First Trial is killing the Wither, which is also the Nether Mining trigger when it happens after the Skyline. Free the End is the End Mining trigger. The full quest order is on [progression](/guides/progression/). Server hosts can pre-generate terrain with Chunky; see [server setup](/guides/server-setup/).

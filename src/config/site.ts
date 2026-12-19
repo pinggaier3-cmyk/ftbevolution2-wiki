@@ -70,37 +70,32 @@ export interface SiteConfig {
 }
 
 export const site: SiteConfig = {
-  name: 'Anvil Quest Wiki',
-  shortName: 'AQ Wiki',
-  description:
-    'Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.',
-  domain: 'anvil.wiki',
-  tagline: 'Your forge for everything Anvil Quest',
-  legalNotice:
-    'Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer.',
-  // 👉 APPLY TEMPLATE: set a real address if you run no social channels —
-  // the contact page renders it as a mailto link.
+  name: 'FTB Evolution 2 Wiki',
+  shortName: 'FE Wiki',
+  description: 'English FTB Evolution 2 wiki covering the quest book, FTB Pyramid, Fabricator, Skyline, mining dimensions, servers, mods, and progression.',
+  domain: 'ftbevolution2.wiki',
+  tagline: 'Quests, mining dimensions, Fabricator, and Skyline progression',
+  legalNotice: 'FTB Evolution 2 Wiki is an unofficial fan-made site. Not affiliated with Feed The Beast or Mojang/Microsoft.',
+  // Set a real address if you run no social channels — the contact page
+  // renders it as a mailto link.
   contactEmail: '',
   social: {
-    official: 'https://example.com/anvil-quest',
-    discord: 'https://discord.gg/example',
-    youtube: 'https://youtube.com/@example',
-    twitter: 'https://twitter.com/example',
-    reddit: 'https://reddit.com/r/anvilquest',
+    official: 'https://www.feed-the-beast.com/modpacks/135-ftb-evolution-2',
+    twitter: 'https://x.com/FTB_Team',
   },
-  // 👉 APPLY TEMPLATE: point these at the game's real canonical pages.
   sameAs: [
-    'https://example.com/anvil-quest',
-    'https://en.wikipedia.org/wiki/Anvil_Quest',
+    'https://www.feed-the-beast.com/modpacks/135-ftb-evolution-2',
+    'https://www.curseforge.com/minecraft/modpacks/ftb-evolution-2',
   ],
   game: {
-    name: 'Anvil Quest',
-    platform: 'Roblox',
-    developer: 'Forge Studios',
-    genre: 'Fantasy RPG',
-    releaseDate: '2026-01-15',
+    name: 'FTB Evolution 2',
+    platform: 'Minecraft',
+    developer: 'Feed The Beast',
+    genre: 'Kitchen Sink',
+    releaseDate: '2026-10-08',
   },
-  // hero.webp is 1200×630 (the recommended OG share aspect ratio).
+  // og:image dims of the SHIPPED hero.webp — if you replace public/images/hero.webp,
+  // update these in src/config/site.ts to match (wrong dims mis-crop share cards).
   ogImageWidth: 1200,
   ogImageHeight: 630,
 };

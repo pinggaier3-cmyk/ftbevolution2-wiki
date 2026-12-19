@@ -12,11 +12,11 @@
 @layer base {
   :root {
     /* Light mode theme color — Anvil orange (forge fire). */
-    --brand: 22 90% 52%;
-    --brand-light: 22 90% 62%;
+    --brand: 160 84% 39%;
+    --brand-light: 160 84% 49%;
     /* Split H/S for derived shades (e.g. darker button backgrounds). */
-    --brand-h: 22;
-    --brand-s: 90%;
+    --brand-h: 160;
+    --brand-s: 84%;
     /* Text-safe shade of the brand: --brand at 52% lightness is only 3.1:1
        on white (WCAG AA needs 4.5:1 for text). Derived from the H/S splits,
        so fork themes that only edit --brand/--brand-light stay consistent. */
@@ -25,10 +25,10 @@
 
   .dark {
     /* Dark mode theme color — slightly deeper. */
-    --brand: 22 85% 48%;
-    --brand-light: 22 85% 58%;
-    --brand-h: 22;
-    --brand-s: 85%;
+    --brand: 160 79% 35%;
+    --brand-light: 160 79% 45%;
+    --brand-h: 160;
+    --brand-s: 79%;
     --brand-text: var(--brand-h) var(--brand-s) 52%;
   }
 }
@@ -46,12 +46,12 @@
   }
 
   .dark {
-    --background: 222 47% 7%;
-    --foreground: 210 40% 98%;
-    --muted: 217 33% 14%;
+    --background: 222 47% 11%;
+    --foreground: 210 40% 96%;
+    --muted: 217 33% 17%;
     --muted-foreground: 215 20% 65%;
-    --border: 217 33% 18%;
-    --card: 222 47% 10%;
+    --border: 217 33% 22%;
+    --card: 217 33% 17%;
     --card-foreground: 210 40% 98%;
   }
 

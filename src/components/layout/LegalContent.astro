@@ -17,35 +17,34 @@ const year = new Date().getFullYear();
   page === 'about' && (
     <>
       <p>
-        {site.name} is a fan-made community wiki dedicated to {game}, a {site.game.genre} on{' '}
-        {site.game.platform} developed by {site.game.developer}. Our mission is to provide accurate,
-        up-to-date guides, tips, and reference material to help players get the most out of the
-        game.
+        {site.name} is an unofficial fan-made wiki dedicated to {game}, a {site.game.genre}{' '}
+        {site.game.platform} modpack from {site.game.developer}. This site is not affiliated with,
+        endorsed by, or sponsored by Feed The Beast, Mojang, or Microsoft. Our mission is to publish
+        accurate, version-stamped reference pages drawn from the pack files and official FTB
+        metadata.
       </p>
       <h2>What We Cover</h2>
       <ul>
-        <li>Boss strategies and attack patterns</li>
-        <li>Item locations, stats, and crafting recipes</li>
-        <li>Active redeemable codes (updated daily)</li>
-        <li>Tier lists and build recommendations</li>
-        <li>Progression guides for new and returning players</li>
+        <li>Getting started on the FTB Pyramid and the first Fabricator / Skyline steps</li>
+        <li>The v1.13.1 quest book: 48 chapters and 1,974 quests</li>
+        <li>Mining Dimension, Nether Mining, and End Mining portal recipes</li>
+        <li>Server setup, Java 25, RAM, and default server.properties</li>
+        <li>Power, storage, magic, exploration, world tiers, ores, and the verified mod list</li>
       </ul>
-      <h2>Community-Driven</h2>
+      <h2>How We Source Facts</h2>
       <p>
-        This wiki is maintained by volunteers. If you spot an error or have content to contribute,
-        join our Discord and let us know. All content is freely accessible — no account required.
+        Gameplay numbers on this wiki come from the official FTB Evolution 2 pack files and FTB /
+        CurseForge metadata. We do not invent recipes, quest counts, or server settings. Pages carry
+        a game-version stamp so readers can see which pack release they describe.
       </p>
       <h2>Contact</h2>
       <p>
-        Reach us via our{' '}
-        <a href={site.social.discord} target="_blank" rel="noopener noreferrer">
-          Discord server
-        </a>{' '}
-        or{' '}
+        Use the{' '}
+        <a href="/contact/">contact page</a> or the official pack channels on{' '}
         <a href={site.social.official} target="_blank" rel="noopener noreferrer">
-          the game's official channels
+          Feed The Beast
         </a>
-        .
+        . All wiki pages are freely accessible — no account required.
       </p>
     </>
   )
@@ -56,7 +55,8 @@ const year = new Date().getFullYear();
     <>
       <p>
         This privacy policy describes how {site.name} ("we", "us", or "our") handles information
-        when you visit this website.
+        when you visit this website at ftbevolution2.wiki. {site.name} is an unofficial fan-made
+        wiki and is not affiliated with Feed The Beast, Mojang, or Microsoft.
       </p>
       <h2>Information We Collect</h2>
       <p>
@@ -137,8 +137,9 @@ const year = new Date().getFullYear();
       <h2>Trademarks</h2>
       <p>
         {game} and all related trademarks, logos, and assets are the property of{' '}
-        {site.game.developer}. {site.name} is an independent fan project and is not affiliated with
-        or endorsed by {site.game.developer}.
+        {site.game.developer}. Minecraft is a trademark of Mojang / Microsoft. {site.name} is an
+        independent unofficial fan project and is not affiliated with or endorsed by Feed The Beast,
+        Mojang, or Microsoft.
       </p>
       <h2>Limitation of Liability</h2>
       <p>
@@ -171,12 +172,9 @@ const year = new Date().getFullYear();
       </p>
       <h2>DMCA / Takedown</h2>
       <p>
-        If you believe any content on this site infringes your copyright, please contact us via our{' '}
-        <a href={site.social.discord} target="_blank" rel="noopener noreferrer">
-          Discord server
-        </a>{' '}
-        with a detailed description of the allegedly infringing material. We will review and respond
-        to valid requests promptly.
+        If you believe any content on this site infringes your copyright, please use the{' '}
+        <a href="/contact/">contact page</a> with a detailed description of the allegedly
+        infringing material. We will review and respond to valid requests promptly.
       </p>
       <h2>Fan-Made Notice</h2>
       <p>{site.legalNotice}</p>
@@ -234,8 +232,8 @@ const year = new Date().getFullYear();
       </ul>
       <h2>Contributing</h2>
       <p>
-        Found a typo or outdated info? Want to add a guide? This wiki is open source — submit changes
-        via pull requests or through any channel listed above.
+        Found a typo or outdated info? Want to add a guide? Use the channels listed above. Always
+        verify pack facts against the current FTB Evolution 2 release before publishing.
       </p>
       <h2>Reporting Issues</h2>
       <p>

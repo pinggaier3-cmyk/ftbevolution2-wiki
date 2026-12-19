@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#f36716"/><text x="32" y="43" font-family="system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">A</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FE">
+  <defs>
+    <linearGradient id="fe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" fill="url(#fe)"/>
+  <path d="M10 50h44" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 46V18h16v6H24v6h8v6h-8v10z" fill="#0f172a"/>
+  <path d="M36 46V18h14v6h-8v6h7v6h-7v4h8v6z" fill="#0f172a"/>
+</svg>

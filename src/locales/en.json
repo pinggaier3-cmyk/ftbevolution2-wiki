@@ -1,24 +1,21 @@
 {
   "$schema": "../../docs/home.schema.json",
   "site": {
-    "name": "Anvil Quest Wiki",
-    "shortName": "AQ Wiki",
-    "description": "Complete Anvil Quest wiki with boss guides, tier lists, codes, item locations, and beginner tips. Every guide carries a last-verified date.",
-    "tagline": "Your forge for everything Anvil Quest",
-    "legalNotice": "Anvil Quest Wiki is a fan-made community site. Not affiliated with or endorsed by the game developer."
+    "name": "FTB Evolution 2 Wiki",
+    "shortName": "FE Wiki",
+    "description": "English FTB Evolution 2 wiki covering the quest book, FTB Pyramid, Fabricator, Skyline, mining dimensions, servers, mods, and progression.",
+    "tagline": "Quests, mining dimensions, Fabricator, and Skyline progression",
+    "legalNotice": "FTB Evolution 2 Wiki is an unofficial fan-made site. Not affiliated with Feed The Beast or Mojang/Microsoft."
   },
   "nav": {
     "home": "Home",
-    "bosses": "Bosses",
-    "guides": "Guides",
-    "items": "Items",
-    "codes": "Codes",
-    "recipes": "Recipes",
     "toggleTheme": "Toggle theme",
     "menu": "Menu",
     "close": "Close",
     "search": "Search",
-    "language": "Language"
+    "language": "Language",
+    "guides": "Guides",
+    "items": "Reference"
   },
   "search": {
     "placeholder": "Search the wiki...",
@@ -60,20 +57,20 @@
     },
     "codesFaq": [
       {
-        "question": "How do I redeem codes?",
-        "answer": "Open the game, click the settings gear in the top-right, paste your code into the Redeem Code field, and confirm. Codes are case-sensitive."
+        "question": "Does FTB Evolution 2 use redeem codes?",
+        "answer": "This wiki does not publish redeem codes. Progression is tracked in the quest book, and most quests pay coins instead of codes."
       },
       {
-        "question": "Why do codes stop working?",
-        "answer": "Codes expire on a schedule set by the developer (usually monthly or tied to update milestones), and some are one-per-account. This page is re-tested regularly."
+        "question": "Where do coins come from?",
+        "answer": "Most Exploration vendor quests pay coins. Coins stay personal even when a team shares quest progress, claims, and shop progress."
       },
       {
-        "question": "How often are new codes released?",
-        "answer": "New codes typically arrive with each major game update. Bookmark this page and check back after every patch."
+        "question": "How do I pay another player?",
+        "answer": "Use /coins pay. Team membership shares quests, claims, chunk-loading, and shop progress, but not coins."
       },
       {
-        "question": "Do codes expire?",
-        "answer": "Yes — most codes have an expiry date, shown next to each code. Expired codes move to the expired table below."
+        "question": "Where is the pyramid shop?",
+        "answer": "The Broker keeps a starter shop on the FTB Pyramid, where every new world begins."
       }
     ],
     "possiblyOutdated": "This guide was last checked on",
@@ -138,293 +135,266 @@
     "paginationAria": "Article pagination"
   },
   "overview": {
-    "bosses": {
-      "overviewTitle": "All Bosses",
-      "overviewDescription": "Complete strategy guides for every boss in Anvil Quest, including attack patterns, weaknesses, and recommended loadouts."
-    },
     "guides": {
-      "overviewTitle": "All Guides",
-      "overviewDescription": "In-depth tutorials covering progression, crafting, combat mechanics, and advanced strategies for Anvil Quest."
+      "overviewTitle": "FTB Evolution 2 Guides",
+      "overviewDescription": "Getting started, quest book, mining dimensions, server setup, progression, magic mods, and world tiers for FTB Evolution 2 v1.13.1."
     },
     "items": {
-      "overviewTitle": "All Items",
-      "overviewDescription": "Comprehensive item database with locations, stats, rarity tiers, and crafting recipes."
-    },
-    "codes": {
-      "overviewTitle": "All Codes",
-      "overviewDescription": "Active Anvil Quest codes for free coins, gems, and exclusive items. Verified daily."
-    },
-    "recipes": {
-      "overviewTitle": "All Recipes",
-      "overviewDescription": "Template demo recipes — swap in your own tested cooking."
+      "overviewTitle": "FTB Evolution 2 Reference",
+      "overviewDescription": "Mod list, power generation, AE2 and Refined Storage, ores, and resources for FTB Evolution 2 v1.13.1."
     }
   },
   "home": {
     "meta": {
-      "title": "Anvil Quest Wiki - Complete Boss Guides, Codes & Tier Lists",
-      "description": "The most complete Anvil Quest wiki. Boss strategies, active codes, item locations, tier lists, and beginner guides. Every page shows when it was last verified."
-    },
-    "hero": {
-      "badge": "Fan-Made Community Wiki",
-      "title": "Anvil Quest Wiki",
-      "description": "Your complete guide to Anvil Quest. Boss strategies, active codes, item locations, tier lists, and everything you need to master the forge.",
-      "ctaPrimary": "Play Anvil Quest",
-      "ctaSecondary": "Browse Guides",
-      "videoId": ""
+      "title": "FTB Evolution 2 Wiki — Quests, Mining Dimension & Guides",
+      "description": "The English FTB Evolution 2 wiki: quest book, FTB Pyramid start, Fabricator, Skyline, mining dimensions, server setup, mods and progression guides."
     },
     "updates": {
-      "title": "Recent Updates"
+      "title": "Recent updates"
     },
-    "start": {
-      "badge": "Start Here",
-      "title": "Your Anvil Quest Journey",
-      "cards": [
+    "popular": {
+      "badge": "Start here",
+      "title": "Most used FTB Evolution 2 pages",
+      "quickLinks": [
         {
-          "number": "1",
-          "title": "Beginner Guide",
-          "description": "New to Anvil Quest? Start here with the essential mechanics, controls, and your first hour walkthrough.",
-          "icon": "lucide:book-open",
-          "href": "/guides/beginner-guide"
+          "label": "Getting Started Guide",
+          "href": "/guides/getting-started/"
         },
         {
-          "number": "2",
-          "title": "Active Codes",
-          "description": "Redeem the latest codes for free coins, gems, and exclusive cosmetic items.",
-          "icon": "lucide:gift",
-          "href": "/codes"
+          "label": "Quest Book Chapters",
+          "href": "/guides/quest-book/"
         },
         {
-          "number": "3",
-          "title": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns, weaknesses, and recommended loadouts.",
-          "icon": "lucide:swords",
-          "href": "/bosses"
+          "label": "Mining Dimension Portals",
+          "href": "/guides/mining-dimension/"
         },
         {
-          "number": "4",
-          "title": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "icon": "lucide:list-ordered",
-          "href": "/guides/weapon-tier-list"
+          "label": "Server Setup",
+          "href": "/guides/server-setup/"
         }
       ]
     },
-    "popular": {
-      "badge": "Trending Now",
-      "title": "Most Read This Week",
-      "quickLinks": [
+    "closingCta": {
+      "title": "Everything leads back to the Pyramid",
+      "description": "Bookmark this wiki and check pages stamped Updated for v1.13.1 after every pack release.",
+      "primary": "Official FTB page",
+      "secondary": "Browse guides"
+    },
+    "hero": {
+      "badge": "Unofficial fan wiki · v1.13.1",
+      "title": "FTB Evolution 2 Wiki",
+      "description": "Quest book, FTB Pyramid start, Fabricator, Skyline, mining dimensions, server setup, and progression for Feed The Beast Evolution 2.",
+      "ctaPrimary": "Official pack page",
+      "ctaSecondary": "Browse guides",
+      "videoId": ""
+    },
+    "start": {
+      "badge": "Quick start",
+      "title": "Your first FTB Evolution 2 steps",
+      "cards": [
         {
-          "label": "Emberfang Boss Guide",
-          "href": "/bosses/emberfang"
+          "number": "1",
+          "title": "Getting Started",
+          "description": "Leave the FTB Pyramid, claim the free backpack, and learn Ultimine, claims, and starter commands.",
+          "icon": "lucide:book-open",
+          "href": "/guides/getting-started/"
         },
         {
-          "label": "Best Weapons Tier List",
-          "href": "/guides/weapon-tier-list"
+          "number": "2",
+          "title": "Quest Book",
+          "description": "All 48 chapters and 1,974 quests, grouped from Welcome through Exploration and Combat.",
+          "icon": "lucide:scroll",
+          "href": "/guides/quest-book/"
         },
         {
-          "label": "Beginner Guide",
-          "href": "/guides/beginner-guide"
+          "number": "3",
+          "title": "Mining Dimension",
+          "description": "Craft the Overworld, Nether, and End mining portals in the FTB Fabricator after the Skyline unlocks.",
+          "icon": "lucide:pickaxe",
+          "href": "/guides/mining-dimension/"
         },
         {
-          "label": "All Active Codes",
-          "href": "/codes"
+          "number": "4",
+          "title": "Progression",
+          "description": "Follow the Feed The Beast path from Fabricator and Skyline to the Heart of the Beast.",
+          "icon": "lucide:flag",
+          "href": "/guides/progression/"
         }
       ]
     },
     "explore": {
-      "title": "Explore the Wiki",
-      "description": "Everything you need, organized by category. Pick a topic and dive in.",
+      "title": "Explore the FTB Evolution 2 Wiki",
+      "description": "Guides and reference pages for quests, servers, power, storage, magic, and ores.",
       "modules": [
         {
           "order": 1,
-          "name": "Anvil Quest Codes",
-          "description": "Active codes for free coins, gems, and exclusive items. Updated daily.",
-          "href": "/codes",
-          "displayType": "badge-list",
+          "name": "FTB Evolution 2 getting started",
+          "description": "Pyramid start, first tools, Fabricator, and the first Skyline launch.",
+          "href": "/guides/getting-started/",
+          "displayType": "steps",
           "highlights": [
             {
-              "label": "ADVENT-2026",
-              "detail": "+250 Gold · expires Dec 25",
-              "badge": "Active"
+              "label": "1",
+              "detail": "Leave the FTB Pyramid by jumping — Slow Falling is applied while you stand in it"
             },
             {
-              "label": "ASHENKEEP",
-              "detail": "Ashen Keep cosmetic set",
-              "badge": "Active"
+              "label": "2",
+              "detail": "Punch wood, equip the free Backpack, and hold backtick to Ultimine"
             },
             {
-              "label": "NEWPLAYER",
-              "detail": "Starter bundle (new accounts)",
-              "badge": "Active"
+              "label": "3",
+              "detail": "Build the FTB Fabricator, then the FTB Skyline"
+            },
+            {
+              "label": "4",
+              "detail": "Open any quest chapter — the quest book is a guide, not a gate"
             }
           ]
         },
         {
           "order": 2,
-          "name": "Boss Strategies",
-          "description": "Complete guides for every boss with attack patterns and weaknesses.",
-          "href": "/bosses",
+          "name": "FTB Evolution 2 quest book",
+          "description": "48 chapters, 1,974 quests, plus 91 quest links.",
+          "href": "/guides/quest-book/",
           "displayType": "labeled-cards",
           "highlights": [
             {
-              "label": "Emberfang",
-              "detail": "Frost warden, early-game gatekeeper"
+              "label": "Main Questline",
+              "detail": "Getting Started (26) and Feed The Beast Progress (48)"
             },
             {
-              "label": "Stormcaller",
-              "detail": "Fire titan, mid-game DPS check"
+              "label": "Tech Mods",
+              "detail": "17 chapters, 654 quests, led by NauTec"
             },
             {
-              "label": "Voidking",
-              "detail": "Final boss, requires full prep"
+              "label": "Magic Mods",
+              "detail": "10 chapters, 383 quests, led by Neo Vitae"
             }
           ]
         },
         {
           "order": 3,
-          "name": "Progression Guides",
-          "description": "Leveling routes, class builds, and endgame preparation.",
-          "href": "/guides",
-          "displayType": "steps",
+          "name": "FTB Evolution 2 mining dimension",
+          "description": "Three Fabricator portals, Overworld-only placement, and dimension layers.",
+          "href": "/guides/mining-dimension/",
+          "displayType": "labeled-cards",
           "highlights": [
             {
-              "label": "1",
-              "detail": "Pick a starting class"
+              "label": "Mining Portal",
+              "detail": "Unlocks after the Skyline · 1,000,000 FE"
             },
             {
-              "label": "2",
-              "detail": "Clear the tutorial forge"
+              "label": "Nether Mining",
+              "detail": "Kill a Wither after the Skyline · 3,000,000 FE"
             },
             {
-              "label": "3",
-              "detail": "Unlock the Shattered Isles"
-            },
-            {
-              "label": "4",
-              "detail": "Defeat your first world boss"
+              "label": "End Mining",
+              "detail": "Free the End · 800,000 FE"
             }
           ]
         },
         {
           "order": 4,
-          "name": "Weapon Tier List",
-          "description": "Ranking every weapon from S to C based on DPS, utility, and synergy.",
-          "href": "/guides/weapon-tier-list",
-          "displayType": "ranked-grid",
+          "name": "FTB Evolution 2 server setup",
+          "description": "Official 1.13.1 files, Java 25, and 6–8 GB RAM.",
+          "href": "/guides/server-setup/",
+          "displayType": "badge-list",
           "highlights": [
             {
-              "label": "S",
-              "detail": "Voidforge Blade, Stormcaller"
+              "label": "Java 25",
+              "detail": "Required runtime for v1.13.1",
+              "badge": "Required"
             },
             {
-              "label": "A",
-              "detail": "Emberclaw, Frostpike"
+              "label": "6 GB RAM",
+              "detail": "Minimum · 8 GB recommended",
+              "badge": "RAM"
             },
             {
-              "label": "B",
-              "detail": "Ironwood Bow, Mace of Dawn"
-            },
-            {
-              "label": "C",
-              "detail": "Starter weapons"
+              "label": "max-players=20",
+              "detail": "Shipped default-server.properties",
+              "badge": "Default"
             }
           ]
         },
         {
           "order": 5,
-          "name": "Update History",
-          "description": "Major patches and events, newest first.",
-          "href": "/recent",
+          "name": "FTB Evolution 2 progression",
+          "description": "Fabricator, Skyline, boss trials, assemblies, and the Heart of the Beast.",
+          "href": "/guides/progression/",
           "displayType": "timeline",
           "highlights": [
             {
-              "label": "v2.5",
-              "detail": "New raid: Shadowforge released",
-              "badge": "Latest"
+              "label": "Fabricator",
+              "detail": "First Feed The Beast Progress quest",
+              "badge": "Start"
             },
             {
-              "label": "v2.4",
-              "detail": "Rebalanced all S-tier weapons"
+              "label": "Skyline",
+              "detail": "Needs 10,000 mB Rocket Fuel in the Fabricator"
             },
             {
-              "label": "v2.3",
-              "detail": "Added 3 new bosses"
-            },
-            {
-              "label": "v2.2",
-              "detail": "Launched season pass system"
+              "label": "Heart of the Beast",
+              "detail": "Draws 40,000,000 FE per tick for three minutes",
+              "badge": "Endgame"
             }
           ]
         },
         {
           "order": 6,
-          "name": "Video Guides",
-          "description": "Watch the best Anvil Quest walkthroughs and boss fights.",
-          "href": "/guides",
-          "displayType": "video-grid",
+          "name": "FTB Evolution 2 reference",
+          "description": "Mods, power, storage, ores, magic, and world tiers.",
+          "href": "/items/",
+          "displayType": "labeled-cards",
           "highlights": [
             {
-              "title": "Beginner Walkthrough",
-              "youtubeId": "dQw4w9WgXcQ",
-              "duration": "12:34"
+              "label": "Mod list",
+              "detail": "445 jars in the v1.13.1 pack"
             },
             {
-              "title": "All Bosses Ranked",
-              "youtubeId": "aaaaaaaaaaa",
-              "duration": "18:42"
+              "label": "Power",
+              "detail": "Early 16–320 FE/t through 300,000 FE/t fusion"
             },
             {
-              "title": "Speedrun Guide",
-              "youtubeId": "bbbbbbbbbbb",
-              "duration": "25:10"
-            },
-            {
-              "title": "Hidden Secrets",
-              "youtubeId": "ccccccccccc",
-              "duration": "9:15"
+              "label": "Ores",
+              "detail": "Adamantite, Aeternium, Aurichalcum, and more"
             }
           ]
         }
       ]
     },
     "faq": {
-      "title": "Frequently Asked Questions",
-      "description": "Quick answers to the most common questions about Anvil Quest.",
+      "title": "FTB Evolution 2 FAQ",
+      "description": "Short answers from the official v1.13.1 pack files and FTB metadata.",
       "items": [
         {
-          "question": "What is Anvil Quest?",
-          "answer": "Anvil Quest is a fantasy RPG on Roblox where you play as a blacksmith apprentice forging weapons and battling bosses across the Shattered Isles. It launched in January 2026 and has over 12 million visits."
+          "question": "What is FTB Evolution 2?",
+          "answer": "FTB Evolution 2 is a kitchen-sink Minecraft modpack with custom progression. Version 1.13.1 targets Minecraft 26.1.2, NeoForge 26.1.2.130, and Java 25. It released on October 8, 2026."
         },
         {
-          "question": "Which class should beginners pick in Anvil Quest?",
-          "answer": "Warrior is the most beginner-friendly class thanks to high HP and simple mechanics. Once you understand the game, Rogue offers the highest damage output for experienced players."
+          "question": "Where do you start in FTB Evolution 2?",
+          "answer": "You start inside the revamped FTB Pyramid, floating high above world spawn. Standing in it gives Slow Falling, so you leave by jumping. The land around it is claimed, and the Broker keeps a starter shop there."
         },
         {
-          "question": "How do I redeem codes in Anvil Quest?",
-          "answer": "Open the game, click the settings gear in the top-right, paste your code into the 'Redeem Code' field, and hit confirm. Codes are case-sensitive."
+          "question": "How many quests are in the FTB Evolution 2 quest book?",
+          "answer": "The v1.13.1 quest book has 48 chapters and 1,974 quests, plus 91 quest links, for 2,065 entries including mirrors. The quest book is a guide, not a gate."
         },
         {
-          "question": "Is Anvil Quest free to play?",
-          "answer": "Yes, Anvil Quest is completely free on Roblox. There are optional cosmetic microtransactions, but they do not affect gameplay balance."
+          "question": "How do you unlock the FTB Evolution 2 mining dimension?",
+          "answer": "Craft the Mining Portal in the FTB Fabricator after the team builds the FTB Skyline. The recipe is 8 Obsidian and 1 Diamond Pickaxe, and it costs 1,000,000 FE. All three mining portals only work in the Overworld."
         },
         {
-          "question": "How often does Anvil Quest update?",
-          "answer": "Forge Studios releases major content updates roughly every two weeks, with smaller hotfixes in between. New bosses and codes are typically added with each major patch."
+          "question": "What are the FTB Evolution 2 server requirements?",
+          "answer": "The pack requires Java 25. RAM is at least 6 GB, with 8 GB recommended, and more for multiplayer. The official 1.13.1 Linux server installer is published by FTB."
         }
       ]
-    },
-    "closingCta": {
-      "title": "Ready to Master the Forge?",
-      "description": "Bookmark this wiki and check back daily for new codes, boss guides, and tier list updates.",
-      "primary": "Play Anvil Quest",
-      "secondary": "Join Our Discord"
     }
   },
   "footer": {
-    "playGame": "Play Anvil Quest",
+    "playGame": "Official FTB page",
     "officialDiscord": "Official Discord",
     "officialYoutube": "Official YouTube",
-    "officialTwitter": "Official Twitter",
+    "officialTwitter": "FTB on X",
     "officialReddit": "Official Reddit",
     "about": "About",
     "faq": "FAQ",
@@ -432,7 +402,7 @@
     "termsOfService": "Terms of Service",
     "copyright": "Copyright",
     "contact": "Contact",
-    "copyrightText": "© 2026 Anvil Quest Wiki. Fan-made, not affiliated with Forge Studios.",
+    "copyrightText": "© 2026 FTB Evolution 2 Wiki. Unofficial fan wiki — not affiliated with Feed The Beast or Mojang/Microsoft.",
     "community": "Community",
     "legal": "Legal"
   }
