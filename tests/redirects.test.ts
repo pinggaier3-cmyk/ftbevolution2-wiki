@@ -28,6 +28,9 @@ import { describe, expect, test } from 'vitest';
  *     /landing/docs and /zh/landing URLs, which forks do not have.
  */
 const repoRoot = fileURLToPath(new URL('..', import.meta.url));
+const isDemoTemplate =
+  /name:\s*['"]Anvil Quest Wiki['"]/.test(readFileSync(`${repoRoot}src/config/site.ts`, 'utf8')) &&
+  /domain:\s*['"]anvil\.wiki['"]/.test(readFileSync(`${repoRoot}src/config/site.ts`, 'utf8'));
 
 /** [old slug, successor lesson] — mirrors the redesign spec's mapping table. */
 const REMOVED_SLUGS: Array<readonly [string, string]> = [
@@ -107,8 +110,8 @@ function slugOf(pathname: string): string {
   return parts[parts.length - 1];
 }
 
-describe('public/_redirects (renamed handbook lesson slugs)', () => {
-  const rules = parseRedirects();
+describe.skipIf(!isDemoTemplate)('public/_redirects (renamed handbook lesson slugs)', () => {
+  const rules = isDemoTemplate ? parseRedirects() : [];
   const handbookRules = rules.filter(isHandbookRule);
 
   test('covers exactly the removed slugs × both locales × both slash forms — nothing more', () => {
@@ -163,8 +166,8 @@ describe('public/_redirects (renamed handbook lesson slugs)', () => {
   });
 });
 
-describe('public/_redirects (locale entry points + root gateway)', () => {
-  const rules = parseRedirects();
+describe.skipIf(!isDemoTemplate)('public/_redirects (locale entry points + root gateway)', () => {
+  const rules = isDemoTemplate ? parseRedirects() : [];
   const localeEntryRules = rules.filter((r) => LOCALE_ENTRY_SOURCE_RE.test(r.source));
 
   test('covers exactly the guessed locale paths + the bare root — nothing more', () => {
@@ -236,7 +239,7 @@ test('fork initialization deletes src/pages/demo.astro on both channels — and 
   expect(landingStep).not.toContain('src/components/RootGateway.astro');
 });
 
-test('the shadow page and the root rule agree on the redirect target', () => {
+test.skipIf(!isDemoTemplate)('the shadow page and the root rule agree on the redirect target', () => {
   // project.ts's demoRootGateway.target must stay byte-identical to the root
   // rule's target — the meta-refresh fallback and the live 301 must land on
   // the same page.
@@ -246,3 +249,25 @@ test('the shadow page and the root rule agree on the redirect target', () => {
   expect(rootRule, 'root gateway rule `/ /zh/landing/ 301`').toBeDefined();
   expect(rootRule?.target).toBe('/zh/landing/');
 });
+
+describe.skipIf(isDemoTemplate)('public/_redirects (wiki short SEO URLs)', () => {
+  test('maps each Day-1 short slug to its category article URL', () => {
+    const raw = readFileSync(`${repoRoot}public/_redirects`, 'utf8');
+    for (const [from, to] of [
+      ['/getting-started/', '/guides/getting-started/'],
+      ['/quest-book/', '/guides/quest-book/'],
+      ['/mining-dimension/', '/guides/mining-dimension/'],
+      ['/server-setup/', '/guides/server-setup/'],
+      ['/mod-list/', '/items/mod-list/'],
+      ['/power-generation/', '/items/power-generation/'],
+      ['/storage-ae2/', '/items/storage-ae2/'],
+      ['/progression/', '/guides/progression/'],
+      ['/magic-mods/', '/guides/magic-mods/'],
+      ['/exploration-world-tiers/', '/guides/exploration-world-tiers/'],
+      ['/ores-resources/', '/items/ores-resources/'],
+    ] as const) {
+      expect(raw).toContain(`${from} ${to} 301`);
+    }
+  });
+});
+

@@ -1,11 +1,11 @@
 {
-  "name": "Anvil Quest Wiki",
-  "short_name": "AQ Wiki",
-  "description": "Complete Anvil Quest wiki with boss guides, codes, and tier lists.",
+  "name": "FTB Evolution 2 Wiki",
+  "short_name": "FE Wiki",
+  "description": "The English FTB Evolution 2 wiki: quest book, FTB Pyramid start, Fabricator, Skyline, mining dimensions, server setup, mods and progression guides.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#f36716",
+  "theme_color": "#10b77f",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

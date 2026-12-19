@@ -1,0 +1,90 @@
+---
+title: 'FTB Evolution 2 Server Setup — Files, Java 25 & RAM'
+description: 'Set up an FTB Evolution 2 1.13.1 server: official server files, Java 25, 6–8 GB RAM, default server.properties, backups and pre-generation tips.'
+category: 'guides'
+image: '../../../../assets/covers/en-guides-server-setup.png'
+date: 2026-12-19
+lastModified: 2026-12-19
+gameVersion: 'v1.13.1'
+tags: ['server', 'server-setup', 'java-25', 'ram']
+summary: 'An FTB Evolution 2 v1.13.1 server needs Java 25 and at least 6 GB of RAM, with 8 GB recommended. Use the official FTB Linux server installer for version 1.13.1, then keep the pack default server.properties unless you have a reason to change them.'
+faq:
+  - question: 'Where do I download the FTB Evolution 2 server files?'
+    answer: 'The official 1.13.1 Linux server installer is https://api.feed-the-beast.com/v1/modpacks/public/modpack/135/100686/server/linux. It was checked on 2026-12-20 and returned HTTP 200 as serverinstall_135_100686, about 18.1 MB.'
+  - question: 'Which Java version does FTB Evolution 2 need?'
+    answer: 'Java 25. The FTB page and API list runtime 25.0.2+10-LTS for this pack.'
+  - question: 'How much RAM does an FTB Evolution 2 server need?'
+    answer: 'At least 6 GB, recommended 8 GB. The API specs list minimum 6144 MB and recommended 8192 MB. Multiplayer needs more than a single-player client.'
+  - question: 'What are the default FTB Evolution 2 server.properties?'
+    answer: 'The pack ships allow-flight=true, enable-command-block=true, max-tick-time=180000, sync-chunk-writes=false, spawn-protection=0, view-distance=10, simulation-distance=10, max-players=20, difficulty=normal, and motd=A FTB Modpack Server.'
+---
+
+import Callout from '~/components/mdx/Callout.astro';
+
+Updated for v1.13.1. This FTB Evolution 2 server guide covers official server files, Java 25, RAM, the shipped `default-server.properties`, and the server-relevant mods in the pack. Client-side first steps are on [getting started](/guides/getting-started/). Pack contents are on the [mod list](/items/mod-list/).
+
+## Where are the official server files?
+
+Official 1.13.1 Linux server installer:
+
+`https://api.feed-the-beast.com/v1/modpacks/public/modpack/135/100686/server/linux`
+
+That URL returned HTTP 200 as `serverinstall_135_100686` (~18.1 MB) when checked on 2026-12-20. The pack version id is 100686. The public pack page is [FTB Evolution 2 on Feed The Beast](https://www.feed-the-beast.com/modpacks/135-ftb-evolution-2).
+
+## What Java and RAM does the server need?
+
+| Requirement | Verified value |
+| --- | --- |
+| Java | Java 25 (runtime 25.0.2+10-LTS) |
+| RAM minimum | 6 GB (API: 6144 MB) |
+| RAM recommended | 8 GB (API: 8192 MB) |
+| Multiplayer | More RAM than the listed client figures |
+
+<Callout type="warn" title="Java 25">The server will not match the pack targets if you launch it on an older Java runtime. Use Java 25.</Callout>
+
+## What default server.properties ship with the pack?
+
+These values are copied from the pack's `default-server.properties`:
+
+```
+allow-flight=true
+enable-command-block=true
+max-tick-time=180000
+sync-chunk-writes=false
+spawn-protection=0
+view-distance=10
+simulation-distance=10
+max-players=20
+difficulty=normal
+motd=A FTB Modpack Server
+```
+
+`allow-flight=true` matters because the pack includes jetpacks and a Paraglider. `spawn-protection=0` fits a pyramid start where the land around spawn is already claimed by the pack.
+
+## Which server mods are included?
+
+| Mod | Role in the pack |
+| --- | --- |
+| FTB Backups 3 | Backups |
+| Chunky | Pre-generate terrain |
+| spark | Profiling |
+| ServerCore | Server-side performance |
+| FTB Chunks | Claims |
+| FTB Teams | Teams |
+| FTB Essentials | Homes, teleports, and related commands |
+| FTB Ranks | Ranks |
+| Auth Me | Authentication |
+
+Claims default to up to 500 chunks; force-loading is up to 25 chunks and only while a team member is online. Those Welcome-chapter limits are listed on [getting started](/guides/getting-started/).
+
+Refined Storage's "System Security" quest is labelled "Great for servers". Storage options are on the [AE2 and storage](/items/storage-ae2/) page.
+
+## What should a host prepare after install?
+
+1. Install Java 25 and allocate at least 6 GB of RAM, 8 GB recommended.
+2. Run the official 1.13.1 server installer.
+3. Keep the shipped defaults unless you have a measured reason to change view or simulation distance.
+4. Use FTB Backups 3 for backups, Chunky to pre-generate, and spark if tick time climbs.
+5. Confirm the world still starts players on the FTB Pyramid.
+
+Mining portals only work in the Overworld, so a server spawn layout should leave room for team portal rooms. See [mining dimension](/guides/mining-dimension/).

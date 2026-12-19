@@ -116,15 +116,15 @@ describe('SEO helpers', () => {
         categoryLabel: 'ボス一覧',
         title: 'エンバーファング攻略',
         slug: 'emberfang',
-        locale: 'ja',
+        locale: 'en',
       });
-      expect(json.itemListElement[0].item).toMatch(/\/ja\/$/);
+      expect(json.itemListElement[0].item).toMatch(/\/$/);
     });
   });
 
   describe('simpleBreadcrumbJsonLd', () => {
     it('emits the Home item with a trailing slash for every locale', () => {
-      for (const locale of ['en', 'ja'] as const) {
+      for (const locale of ['en'] as const) {
         const json = simpleBreadcrumbJsonLd({
           pageLabel: 'All Bosses',
           path: '/bosses/',
@@ -182,8 +182,8 @@ describe('SEO helpers', () => {
     });
 
     it('skips the suffix when the title already carries the game name', () => {
-      const t = pageTitle('Anvil Quest Boss Guide');
-      expect(t).toBe('Anvil Quest Boss Guide');
+      const t = pageTitle(`${site.game.name} Boss Guide`);
+      expect(t).toBe(`${site.game.name} Boss Guide`);
     });
 
     it('switches to the short suffix for long titles (>50 chars)', () => {
